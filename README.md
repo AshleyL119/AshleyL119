@@ -1,7 +1,5 @@
 <h1 align="center">Hi, I'm Ashley</h1>
-<h3 align="center">Student programmer with frontend experience</h3>
-
-- 🔭 I’m currently working on a RCOS project, [VR RCC](https://github.com/AshleyL119/VRCTF_RCOS.git)
+<h3 align="center"> </h3>
 
 - 👨‍💻 All of my projects are available at [https://github.com/AshleyL119](https://github.com/AshleyL119)
 
